@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Installation | Flipper32</title><meta name="description" content="Step-by-step guide to flash Flipper32 on an ESP32 with the online ESPFlasher.">
+<meta name="theme-color" content="#FF7900"><link rel="icon" href="logo-badge.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body data-page="installation"><header></header><main>
+
+<div class='wrap page-head'><h1>Installation</h1><p>Flash Flipper32 to your ESP32 from the browser. No software to install.</p></div>
+<section><div class=wrap><h2>Requirements</h2><ul class=list><li>ESP32 development board</li><li>0.96-inch I2C OLED display (attached or on a breadboard)</li><li>Smartphone to control the ESP32</li><li>Computer and a USB data cable</li></ul>
+<ol class=steps>
+<li><div><b>Connect the ESP32 to your PC</b><p>Use a USB cable that carries data, not only power.</p></div></li>
+<li><div><b>Download the Flipper32 .bin file</b><p>Get it from the <a href=downloads.html>Downloads page</a>.</p></div></li>
+<li><div><b>Open the online ESPFlasher</b><p><a data-flasher href=# target=_blank rel=noopener>Open ESPFlasher</a>. Use a Chromium-based browser such as Chrome or Edge, which supports Web Serial.</p></div></li>
+<li><div><b>Click Select Device</b><p>Choose the COM port of your ESP32 in the dialog.</p></div></li>
+<li><div><b>Select the downloaded firmware</b><p>Pick the Flipper32 <code>.bin</code> file you saved.</p></div></li>
+<li><div><b>Follow the flashing instructions</b><p>Let the flasher finish and do not unplug the board until it reports completion.</p></div></li></ol>
+<div class=row><a class=btn data-flasher href=# target=_blank rel=noopener>Open ESPFlasher</a><a class='btn ghost' href=downloads.html>Get the .bin file</a></div>
+<h2 style='margin-top:3rem'>Troubleshooting</h2><ul class=list><li>Port not listed: try another cable or USB port, and install the USB driver for your board if needed.</li><li>Connection fails: some boards need the BOOT button held while connecting.</li></ul><div class="warn"><h3>Safety and legal disclaimer</h3><p>Only use security-testing features on systems and networks you own or have explicit permission to test. Do not use Flipper32 for unauthorized access, credential collection or attacks. You are responsible for following the laws in your country.</p></div></div></section>
+</main><footer></footer><script src="app.js"></script></body></html>
